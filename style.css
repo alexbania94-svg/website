@@ -1028,7 +1028,7 @@ footer.site.f2 h4{font-size:1.15rem;margin:0 0 10px}
 footer.site.f2 .f-icons{display:flex;gap:10px;margin:0}
 .f2-fine{grid-area:fine;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px 22px;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:26px;font-size:.78rem;color:#A9B6AB}
 .f2-fine p{margin:0}
-.f2-fine .ai-line{display:block;font-size:.7rem;color:#7F8F83;margin-top:2px}
+.f2-fine .ai-line{display:block;font-size:.7rem;color:#839387;margin-top:2px}
 .f2-fine .legal-links{display:flex;gap:16px}
 .f2-fine .legal-links a{color:#C9D3CA}
 @media (max-width:960px){
@@ -1260,6 +1260,8 @@ body.ss-open{overflow:hidden}
 .ss-form{display:flex;align-items:center;gap:12px;padding:14px 16px 14px 22px;border-bottom:1px solid var(--line);color:var(--green)}
 .ss-form svg{flex:none}
 .ss-form input{flex:1;min-width:0;border:0;background:transparent;font:400 1.3rem/1.4 var(--sans);color:var(--ink);padding:14px 0;outline:none}
+/* Ορατή ένδειξη όταν ο επισκέπτης βρίσκεται στο πεδίο αναζήτησης (προσβασιμότητα) */
+.ss-form:focus-within{border-bottom-color:var(--green);box-shadow:inset 0 -1px 0 var(--green)}
 .ss-form input::-webkit-search-cancel-button{display:none}
 .ss-close{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:1rem;cursor:pointer}
 .ss-close:hover{border-color:var(--deep)}
