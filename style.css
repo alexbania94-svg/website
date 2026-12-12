@@ -123,7 +123,7 @@ dl.facts dd{margin:0}
 
 footer.site{background:#18291F;color:#C9D3CA;padding:56px 0 34px;font-size:.92rem}
 footer.site .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px}
-footer.site h4{font-family:var(--serif);color:#fff;font-weight:500;font-size:1.25rem;margin:0 0 10px}
+footer.site h2{font-family:var(--serif);color:#fff;font-weight:500;font-size:1.25rem;margin:0 0 10px;line-height:inherit}
 footer.site a{color:#fff}
 footer.site .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:.8rem;color:#93A296}
 
@@ -426,11 +426,11 @@ header.site.scrolled{box-shadow:0 6px 18px -12px rgba(31,51,40,.35)}
 @media (max-width:520px){.pcard h3{margin:16px 12px 4px}.pcard p{margin:0 12px 16px}}
 
 footer.site .creds-line{margin:-6px 0 10px;font-size:.85rem;letter-spacing:.06em;color:#E3EBE4}
-footer.site h4 .creds{font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:#E3EBE4;font-weight:400;white-space:nowrap}
+footer.site h2 .creds{font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:#E3EBE4;font-weight:400;white-space:nowrap}
 /* Πιο στενό footer */
 footer.site{padding:30px 0 18px;font-size:.88rem;line-height:1.5}
 footer.site .wrap{gap:18px 34px}
-footer.site h4{font-size:1.1rem;margin:0 0 6px}
+footer.site h2{font-size:1.1rem;margin:0 0 6px}
 footer.site p{margin:0 0 .4em}
 footer.site .ig{width:36px;height:36px}
 footer.site .fine{padding-top:12px;margin-top:4px}
@@ -493,10 +493,10 @@ nav.main a{white-space:nowrap}
  footer.site{padding:22px 0 16px;font-size:.8rem;line-height:1.45}
  footer.site .wrap{grid-template-columns:1fr 1fr;gap:12px 18px}
  footer.site .wrap>div:first-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
- footer.site .wrap>div:first-child h4{width:100%;margin:0}
+ footer.site .wrap>div:first-child h2{width:100%;margin:0}
  footer.site .wrap>div:first-child p{margin:0}
- footer.site h4{font-size:1rem;margin:0 0 4px}
- footer.site h4 .creds{font-size:.72rem}
+ footer.site h2{font-size:1rem;margin:0 0 4px}
+ footer.site h2 .creds{font-size:.72rem}
  footer.site p{margin:0}
  footer.site .ig svg{width:18px;height:18px}
  footer.site .ig{width:32px;height:32px}
@@ -1018,7 +1018,7 @@ footer.site.f2 .wrap{display:grid;grid-template-columns:1fr 1.4fr 1fr;grid-templ
 .f2-logo img{display:block;width:214px;height:auto}
 .f2-sub{margin:0;font-size:.85rem;color:#C9D3CA}
 .f2-sub .creds{color:#fff;letter-spacing:.04em}
-footer.site.f2 h4{font-size:1.15rem;margin:0 0 10px}
+footer.site.f2 h2{font-size:1.15rem;margin:0 0 10px}
 .f2-nav ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .f2-nav a,.f2-book a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25)}
 .f2-nav a:hover,.f2-book a:hover{border-bottom-color:#fff}
@@ -1100,9 +1100,9 @@ header.site .logo img{height:60px}
  .f2-brand{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;padding-bottom:22px}
  .f2-sub{font-size:.82rem;line-height:1.5;max-width:300px}
  .f2-follow{padding-bottom:0}
- footer.site.f2 .f2-follow h4{font-size:.95rem;font-family:var(--sans);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#93A296;margin-bottom:10px}
+ footer.site.f2 .f2-follow h2{font-size:.95rem;font-family:var(--sans);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#93A296;margin-bottom:10px}
  .f2-book{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
- .f2-book h4{grid-column:1/-1}
+ .f2-book h2{grid-column:1/-1}
  .f2-book p+p{margin-top:0}
  .f2-nav ul{gap:8px}
  .f2-fine{margin-top:34px}
@@ -1113,7 +1113,7 @@ header.site .logo img{height:60px}
  .f2-sub,.f2-follow{padding-left:57px}
  .f2-sub{font-size:.82rem;color:#C9D3CA;line-height:1.55}
  .f2-sub .creds{color:#C9D3CA;letter-spacing:.03em;margin-bottom:0}
- footer.site.f2 .f2-follow h4{font-size:.72rem;letter-spacing:.12em;margin-bottom:8px;font-weight:400}
+ footer.site.f2 .f2-follow h2{font-size:.72rem;letter-spacing:.12em;margin-bottom:8px;font-weight:400}
  footer.site.f2 .f2-follow .ig{width:34px;height:34px}
 }
 /* v32: άρθρα με άνετο πλάτος ανάγνωσης, περιεχόμενα στο πλάι σε υπολογιστή.
@@ -1593,3 +1593,5 @@ section.block.more-topics{padding-top:0}
 @media (min-width:761px) and (max-width:1100px){.trustA .wrap{grid-template-columns:repeat(2,1fr)}}
 .prose .art-end{margin-top:2.4em;padding-top:1.3em;border-top:1px solid var(--line);align-items:center;gap:10px 14px}
 .art-end-q{margin:0;flex-basis:100%;font-size:.95rem;color:var(--muted)}
+
+.who .loc{display:block;margin-top:4px}.who .loc .pin{vertical-align:-2px;margin-right:6px}
