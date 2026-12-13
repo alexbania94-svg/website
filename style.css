@@ -406,7 +406,8 @@ header.site.scrolled{box-shadow:0 6px 18px -12px rgba(31,51,40,.35)}
 .jump .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
 .jump a{flex:none;white-space:nowrap;text-decoration:none;color:var(--deep);background:var(--sage-l);border-radius:999px;padding:6px 14px;font-size:.88rem}
 .jump a:hover{background:#cfdacd}
-.cond-section{scroll-margin-top:150px}
+/* Το θέμα σταματά με τη φωτογραφία λίγο κάτω από την κεφαλίδα */
+.cond-section{scroll-margin-top:calc(var(--hh,60px) - 32px)}
 /* Πλήρης στοίχιση μόνο σε μεγάλες οθόνες */
 @media (max-width:760px){.justify p{text-align:left;hyphens:manual;-webkit-hyphens:manual}}
 /* Κινητό: το σταθερό κουμπί εμφανίζεται αφού περάσετε την αρχή της σελίδας */
@@ -1595,3 +1596,8 @@ section.block.more-topics{padding-top:0}
 .art-end-q{margin:0;flex-basis:100%;font-size:.95rem;color:var(--muted)}
 
 .who .loc{display:block;margin-top:4px}.who .loc .pin{vertical-align:-2px;margin-right:6px}
+/* Φωτογραφίες: χωρίς «Αποθήκευση εικόνας» στο παρατεταμένο πάτημα και χωρίς σύρσιμο */
+img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+/* Άρθρα και Σχετικά: το κείμενο δεν επιλέγεται για αντιγραφή (τα email και τηλέφωνα μένουν ελεύθερα) */
+.article-body,main.no-copy{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.article-body a[href^="mailto:"],.article-body a[href^="tel:"],main.no-copy a[href^="mailto:"],main.no-copy a[href^="tel:"],.article-body input,.article-body textarea,main.no-copy input,main.no-copy textarea{user-select:text;-webkit-user-select:text;-webkit-touch-callout:default}

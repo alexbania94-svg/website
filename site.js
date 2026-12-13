@@ -96,7 +96,7 @@
   function close(){ov.hidden=true;document.body.classList.remove('ss-open');btn.setAttribute('aria-expanded','false');btn.focus({preventScroll:true})}
   btn.addEventListener('click',function(){ov&&!ov.hidden?close():open()});
   /* όταν ένα αποτέλεσμα δείχνει ερώτηση που ανοίγει (details), την ανοίγουμε */
-  function openTarget(h){if(!h)return;var t;try{t=document.querySelector(decodeURIComponent(h))}catch(e){return}if(!t)return;var d=t.tagName==='DETAILS'?t:t.closest('details');if(d)d.open=true;var y=t.getBoundingClientRect().top+scrollY-((document.querySelector('header.site')||{}).offsetHeight||0)-14;scrollTo({top:y,behavior:'smooth'})}
+  function openTarget(h){if(!h)return;var t;try{t=document.querySelector(decodeURIComponent(h))}catch(e){return}if(!t)return;var d=t.tagName==='DETAILS'?t:t.closest('details');if(d)d.open=true;var sm=parseFloat(getComputedStyle(t).scrollMarginTop)||0;var y=t.getBoundingClientRect().top+scrollY-(sm||(((document.querySelector('header.site')||{}).offsetHeight||0)+14));scrollTo({top:y,behavior:'smooth'})}
   if(location.hash)window.addEventListener('load',function(){var t;try{t=document.querySelector(decodeURIComponent(location.hash))}catch(e){}if(t&&(t.tagName==='DETAILS'||t.closest('details')))openTarget(location.hash)});
 })();
 
@@ -119,3 +119,7 @@
 (function(){var h=document.querySelector('header.site');if(!h)return;function s(){document.documentElement.style.setProperty('--hh',h.getBoundingClientRect().height+'px')}s();addEventListener('resize',s);addEventListener('scroll',s,{passive:true});var t=document.querySelector('.menu-toggle');if(t)t.addEventListener('click',s)})();
 /* μενού: άνοιγμα λίστας θεμάτων στο κινητό (24/11/2026) */
 (function(){document.querySelectorAll('.dd-tog').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var p=b.parentNode,o=p.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'−':'+'})})})();
+/* Φωτογραφίες: χωρίς μενού δεξιού κλικ και χωρίς σύρσιμο */
+(function(){function isImg(e){return e.target&&e.target.tagName==='IMG'}document.addEventListener('contextmenu',function(e){if(isImg(e))e.preventDefault()});document.addEventListener('dragstart',function(e){if(isImg(e))e.preventDefault()})})();
+/* Άρθρα και Σχετικά: χωρίς αντιγραφή κειμένου */
+(function(){var P='.article-body,main.no-copy',F='a[href^="mailto:"],a[href^="tel:"],input,textarea';function blocked(n){if(!n)return false;var el=n.nodeType===1?n:n.parentElement;return !!(el&&el.closest(P)&&!el.closest(F))}function stop(e){var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;var s=getSelection();if(s&&s.rangeCount&&(blocked(s.anchorNode)||blocked(s.focusNode)))e.preventDefault()}document.addEventListener('copy',stop);document.addEventListener('cut',stop);document.addEventListener('selectstart',function(e){if(blocked(e.target))e.preventDefault()})})();
